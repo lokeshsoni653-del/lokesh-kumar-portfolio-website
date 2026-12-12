@@ -3,107 +3,80 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap">
-  <title>Lokesh Kumar — Resume</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<title>Lokesh Kumar — Curriculum Vitae</title>
+<meta name="description" content="Curriculum Vitae of Lokesh Kumar — Software Engineering Researcher &amp; Lead Systems Architect (SAU Tando Jam, Expected July 2027 | ORCID: 0009-0006-6510-6393 | IEEE #99402233)."/>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-
   body {
     font-family: 'Inter', Arial, sans-serif;
-    font-size: 10.2pt;
+    font-size: 9.2pt;
     color: #1a1915;
     background: #e5e7eb;
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    padding: 2rem;
+    padding: 2rem 1rem 5rem;
     min-height: 100vh;
   }
-
   .page {
     background: #fff;
     width: 210mm;
-    min-height: 297mm;
-    padding: 11mm 13mm 11mm 13mm;
-    box-shadow: 0 8px 40px rgba(0,0,0,0.18);
+    max-width: 100%;
+    padding: 11mm 13mm;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.16);
   }
-
-  /* ── HEADER ── */
-  .header { text-align: center; margin-bottom: 9px; }
-  .header h1 { font-size: 22pt; font-weight: 700; letter-spacing: -0.5px; color: #111; }
-  .header .role { font-size: 10pt; color: #555; margin: 3px 0 5px; font-weight: 400; }
-  .contact-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 16px; font-size: 8.8pt; color: #444; }
-  .contact-row a { color: #2563EB; text-decoration: none; }
-  .contact-row span { display: flex; align-items: center; gap: 4px; }
-  .icon { font-size: 8pt; }
-
-  /* ── SECTION ── */
-  .section { margin-bottom: 8px; }
+  .header { text-align: center; margin-bottom: 10px; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 8px; }
+  .header h1 { font-size: 20pt; font-weight: 700; letter-spacing: -0.4px; color: #0f172a; }
+  .header .role { font-size: 9.4pt; color: #1d4ed8; margin: 3px 0 6px; font-weight: 600; }
+  .contact-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 12px; font-size: 8.3pt; color: #334155; }
+  .contact-row a { color: #1d4ed8; text-decoration: none; }
+  .contact-row a:hover { text-decoration: underline; }
+  .section { margin-bottom: 9px; }
   .section-title {
-    font-size: 10.5pt; font-weight: 700; color: #2563EB;
+    font-size: 9.6pt; font-weight: 700; color: #1d4ed8;
     text-transform: uppercase; letter-spacing: 0.06em;
-    padding-bottom: 2px;
-    border-bottom: 1.5px solid #BFDBFE;
+    padding-bottom: 2px; border-bottom: 1.5px solid #bfdbfe;
     margin-bottom: 5px;
   }
-
-  /* ── SUMMARY ── */
-  .summary { font-size: 9.4pt; line-height: 1.55; color: #333; }
-
-  /* ── SKILLS TABLE ── */
+  .summary { font-size: 8.8pt; line-height: 1.48; color: #334155; }
   .skills-table { width: 100%; border-collapse: collapse; }
-  .skills-table td { padding: 1.5px 4px; font-size: 9pt; vertical-align: top; line-height: 1.5; }
-  .skills-table td:first-child { font-weight: 600; color: #1a1915; white-space: nowrap; padding-right: 10px; width: 34%; }
-  .skills-table td:last-child { color: #444; }
-
-  /* ── EXPERIENCE ── */
-  .job { margin-bottom: 7px; }
-  .job-header { display: flex; justify-content: space-between; align-items: baseline; }
-  .job-company { font-weight: 700; font-size: 9.8pt; }
-  .job-date { font-size: 8.5pt; color: #555; font-style: italic; }
-  .job-role { font-size: 9pt; color: #2563EB; font-weight: 500; margin: 1px 0 3px; }
-  ul { padding-left: 14px; }
-  ul li { font-size: 9pt; color: #333; line-height: 1.5; margin-bottom: 1px; }
-  ul li::marker { color: #2563EB; }
-
-  /* ── PROJECTS ── */
-  .project { margin-bottom: 6px; }
-  .project-title { font-weight: 700; font-size: 9.4pt; color: #1a1915; }
-  .project-title a { color: #2563EB; text-decoration: none; font-weight: 400; font-size: 8.4pt; margin-left: 5px; }
-  .project p { font-size: 9pt; color: #444; line-height: 1.5; margin-top: 2px; padding-left: 14px; }
-
-  /* ── EDUCATION ── */
-  .edu-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
-  .edu-school { font-weight: 700; font-size: 9.5pt; }
-  .edu-date { font-size: 8.5pt; color: #555; font-style: italic; }
-  .edu-degree { font-size: 9pt; color: #444; }
-  .edu-score { font-weight: 600; color: #2563EB; }
-
-  /* ── CERTS ── */
-  .certs-list { padding-left: 14px; }
-  .certs-list li { font-size: 9pt; color: #333; line-height: 1.55; margin-bottom: 1px; }
-  .certs-list li::marker { color: #2563EB; }
-  .certs-list a { color: #2563EB; text-decoration: none; font-size: 8pt; }
-
-  /* ── DIVIDER ── */
-  .divider { border: none; border-top: 1px solid #e5e7eb; margin: 5px 0; }
-
-  /* ── PRINT ── */
+  .skills-table td { padding: 2px 4px; font-size: 8.5pt; vertical-align: top; line-height: 1.42; }
+  .skills-table td:first-child { font-weight: 700; color: #0f172a; white-space: nowrap; padding-right: 10px; width: 30%; }
+  .skills-table td:last-child { color: #334155; }
+  .item { margin-bottom: 6px; }
+  .item-header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .item-title { font-weight: 700; font-size: 9pt; color: #0f172a; }
+  .item-title a { color: #1d4ed8; text-decoration: none; font-weight: 500; font-size: 8pt; margin-left: 5px; }
+  .item-date { font-size: 8pt; color: #64748b; font-style: italic; }
+  .item-sub { font-size: 8.4pt; color: #1d4ed8; font-weight: 600; margin: 1px 0 2px; }
+  ul { padding-left: 15px; }
+  ul li { font-size: 8.5pt; color: #334155; line-height: 1.44; margin-bottom: 2px; }
+  ul li::marker { color: #2563eb; }
+  .item p { font-size: 8.5pt; color: #334155; line-height: 1.44; margin-top: 2px; }
+  .toolbar {
+    position: fixed; bottom: 1.5rem; right: 1.5rem; display: flex; gap: 0.6rem; flex-wrap: wrap; z-index: 99;
+  }
+  .toolbar a, .toolbar button {
+    background: #2563eb; color: #fff; border: none; padding: 0.65rem 1.2rem;
+    border-radius: 8px; font-size: 0.85rem; font-weight: 700; cursor: pointer;
+    text-decoration: none; box-shadow: 0 4px 16px rgba(37,99,235,0.35);
+    font-family: inherit;
+  }
+  .toolbar a.secondary { background: #0f172a; box-shadow: 0 4px 16px rgba(15,23,42,0.3); }
   @media print {
     body { background: #fff; padding: 0; }
-    .page { box-shadow: none; padding: 10mm 13mm; }
+    .page { box-shadow: none; padding: 9mm 11mm; width: 100%; }
+    .no-print { display: none !important; }
     @page { size: A4; margin: 0; }
   }
 </style>
-  <link rel="preload" as="image" href="avatar-v5.png" type="image/png">
-  <link rel="canonical" href="https://lokeshkumar.me/resume.html"/>
-  <meta property="og:url" content="https://lokeshkumar.me/resume.html"/>
-  <meta property="og:image" content="https://lokeshkumar.me/avatar-v5.png"/>
-  <meta name="twitter:card" content="summary_large_image"/>
+<link rel="canonical" href="https://lokeshkumar.me/resume.html"/>
+<meta property="og:url" content="https://lokeshkumar.me/resume.html"/>
+<meta property="og:image" content="https://lokeshkumar.me/avatar-v5.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
 </head>
 <body>
 <div class="page">
@@ -111,174 +84,155 @@
   <!-- HEADER -->
   <div class="header">
     <h1>Lokesh Kumar</h1>
-    <div class="role">Software Engineer &mdash; Supply Chain &amp; Data Systems Architect</div>
+    <div class="role">Software Engineering Researcher &amp; Lead Systems Architect | Edge IoT, Low-Resource NLP &amp; Cybersecurity</div>
     <div class="contact-row">
-      <span>📍 Mithi, Tharparkar, Sindh, Pakistan</span>
-      <span>📞 <a href="tel:+923033021048">0303-3021048</a></span>
-      <span>✉️ <a href="mailto:lokeshsoni653@gmail.com">lokeshsoni653@gmail.com</a></span>
-      <span>🌐 <a href="https://lokeshkumar.me" target="_blank" rel="noopener noreferrer">lokeshkumar.me</a></span>
-      <span>💻 <a href="https://github.com/lokeshsoni653-del">github.com/lokeshsoni653-del</a></span>
-      <span>💼 <a href="https://www.linkedin.com/in/lokesh-kumar-76060722a">linkedin.com/in/lokesh-kumar-76060722a</a></span>
+      <span>Hyderabad / Tando Jam, Sindh, Pakistan</span>
+      <span><a href="mailto:lokeshsoni653@gmail.com">lokeshsoni653@gmail.com</a></span>
+      <span><a href="https://lokeshkumar.me" target="_blank" rel="noopener noreferrer">lokeshkumar.me</a></span>
+      <span><a href="https://orcid.org/0009-0006-6510-6393" target="_blank" rel="noopener noreferrer">ORCID: 0009-0006-6510-6393</a></span>
+      <span><a href="https://scholar.google.com/citations?user=NsmEvqMAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></span>
+      <span><a href="https://github.com/lokeshsoni653-del" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+      <span>IEEE Student Member #99402233</span>
     </div>
   </div>
 
-  <!-- SUMMARY -->
+  <!-- PROFILE SUMMARY -->
   <div class="section">
-    <div class="section-title">Professional Summary</div>
+    <div class="section-title">Research &amp; Engineering Profile</div>
     <p class="summary">
-      Final-year Software Engineering student <strong>(CGPA: 3.00)</strong> with <strong>20+ live deployed Python applications</strong> built for Pakistan's leading enterprises — Engro, Nestlé, Telenor, Hamdard, Colgate, Akhuwat, and more. Specializing in geospatial supply chain routing, retail telematics dashboards, and operational data pipelines. Proven ability to translate complex logistics and inventory data into secure, real-time web applications that reduce dispatch latency and optimize large-scale FMCG distribution networks.
+      Final-year BS Software Engineering candidate at Sindh Agriculture University (SAU), Tando Jam (<strong>CGPA: 3.00 / 4.0</strong>; <strong>3.65 GPA</strong> in advanced third-year coursework; <strong>Expected Graduation: July 2027</strong>). Author of <strong>4 CERN Zenodo open-access research records</strong> with persistent DataCite DOIs, creator of the first MIT-licensed 1,000-utterance Dhatki agricultural NLP corpus on Hugging Face, and co-author of a joint SAU–MUET Agri-Logistics IDAS research preprint with Prof. Dr. Bhawani Shankar Chowdhry (field-partnered with SPO Pakistan). Focused on offline-first cyber-physical Edge IoT, low-resource vernacular NLP, mobile APK security forensics, and resilient full-stack engineering.
     </p>
-  </div>
-
-  <!-- SKILLS -->
-  <div class="section">
-    <div class="section-title">Technical Skills</div>
-    <table class="skills-table">
-      <tr>
-        <td>Supply Chain &amp; Retail IT</td>
-        <td>Geospatial Route Optimization, Decentralized Inventory Reporting, Live ETA Tracking, Cold Chain Analytics, Demand Forecasting</td>
-      </tr>
-      <tr>
-        <td>Languages &amp; Data Eng.</td>
-        <td>Python (Pandas, NumPy, NetworkX), SQL, JavaScript (ES6+), HTML5, CSS3</td>
-      </tr>
-      <tr>
-        <td>Frameworks &amp; Arch.</td>
-        <td>Streamlit, Custom WebSocket Engines, Folium/Leaflet (Spatial Mapping), NLP/RAG Pipelines</td>
-      </tr>
-      <tr>
-        <td>Tools &amp; Methods</td>
-        <td>Git/GitHub, Agile/Scrum, CI/CD, Rapid Prototyping, WordPress/Elementor, Advanced MS Excel</td>
-      </tr>
-    </table>
-  </div>
-
-  <!-- EXPERIENCE -->
-  <div class="section">
-    <div class="section-title">Professional Experience</div>
-
-    <div class="job">
-      <div class="job-header">
-        <span class="job-company">Alkhidmat Foundation Pakistan</span>
-        <span class="job-date">June 30, 2026 &ndash; August 30, 2026 &nbsp;|&nbsp; Ref: AKFP/VM/2883</span>
-      </div>
-      <div class="job-role">Summer Intern &mdash; Volunteer Management Department</div>
-      <ul>
-        <li>Participated in volunteer mobilization, program coordination, and operational community outreach workflows across welfare programs.</li>
-        <li>Streamlined volunteer registration tracking and operational field reporting under senior department leadership.</li>
-        <li>Conferred with formal <strong>Achievement Award</strong> and official <strong>Internship Completion Letter</strong> authorized by Volunteer Management Department leadership.</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-header">
-        <span class="job-company">Pakistan Hindu Council</span>
-        <span class="job-date">March 26, 2026 &ndash; May 7, 2026 &nbsp;|&nbsp; Karachi, Pakistan</span>
-      </div>
-      <div class="job-role">Data, Operations &amp; AI Intern</div>
-      <ul>
-        <li>Architected a secure <strong>NLP/RAG chatbot</strong> in Python enabling staff to query internal operational databases in natural language — eliminating manual document sorting and reducing data retrieval time across decentralized regional hubs.</li>
-        <li>Restructured manual data collection pipelines with automated Python workflows, significantly reducing reporting latency and improving data accuracy delivered to executive management.</li>
-        <li>Developed custom Python scripts to clean, filter, and aggregate multi-source operational data into structured, executive-ready reporting formats.</li>
-      </ul>
-    </div>
-
-    <div class="job">
-      <div class="job-header">
-        <span class="job-company">Interns Pakistan</span>
-        <span class="job-date">December 2024 &ndash; January 2025 &nbsp;|&nbsp; Remote</span>
-      </div>
-      <div class="job-role">Web Development Intern</div>
-      <ul>
-        <li>Built responsive digital interfaces using HTML5, CSS3, and JavaScript as part of the Career Accelerator Internship Program; performance rated above expectations. (Certificate ID: IPB5078277)</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- PROJECTS -->
-  <div class="section">
-    <div class="section-title">Key Projects &nbsp;<span style="font-weight:400;font-size:8.5pt;color:#555;text-transform:none;letter-spacing:0">(20+ live deployments — full portfolio at link above)</span></div>
-
-    <div class="project">
-      <div class="project-title">
-        PhishShield — AI-Powered Phishing URL Detector
-        <a href="https://gregarious-elf-40417f.netlify.app/">↗ Live App</a>
-      </div>
-      <p>Real-time AI-powered threat intelligence engine analyzing URLs for 18+ lexical and structural signals. Built with a responsive risk-score gauge, bulk scanning tools, and simulated live threat feeds to defend against zero-day phishing.</p>
-    </div>
-
-    <div class="project">
-      <div class="project-title">
-        Nestlé Agri-Logistics &amp; Supply Chain Optimizer
-        <a href="https://nestle-agri-logistics-optimizer-irgdbj84hmrf7m7zq6ktir.streamlit.app/">↗ Live App</a>
-      </div>
-      <p>Geospatial routing engine mapping milk collection from 1,000+ rural farms to processing facilities. Enforces freshness time-windows, vehicle capacity constraints, and spoilage risk scoring — applicable to regional FMCG retail distribution.</p>
-    </div>
-
-    <div class="project">
-      <div class="project-title">
-        FMCG Telemetry Engine — Industrial Hub Digital Twin
-        <a href="https://github.com/lokeshsoni653-del/mondelez-digital-twin-engine">↗ GitHub</a>
-      </div>
-      <p>High-velocity telemetry pipeline using pure Python WebSockets to process real-time operational data simulating FMCG manufacturing lines, monitoring system velocity and capacity thresholds.</p>
-    </div>
-
-    <div class="project">
-      <div class="project-title">
-        S&P Global CI/CD Pipeline Simulator &amp; Visualizer
-        <a href="https://sp-global-cicd-pipeline-jscgp9kscdwknuwctqvo7v.streamlit.app/">↗ Live App</a>
-      </div>
-      <p>Developed an interactive Python-based DevOps dashboard simulating automated Salesforce release stages, static code analysis verification, UAT staging checks, and deployment validation workflows to visually demonstrate enterprise pipeline best practices.</p>
-    </div>
   </div>
 
   <!-- EDUCATION -->
   <div class="section">
     <div class="section-title">Education</div>
-    <div class="edu-row">
-      <span class="edu-school">Sindh Agriculture University, Tando Jam</span>
-      <span class="edu-date">Expected December 2026</span>
-    </div>
-    <div class="edu-degree">BS in Software Engineering &nbsp;&mdash;&nbsp; <span class="edu-score">CGPA: 3.00</span></div>
-
-    <div style="margin-top:5px">
-      <div class="edu-row">
-        <span class="edu-school">Higher Secondary School Certificate (Pre-Medical)</span>
-        <span class="edu-date">2022</span>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Sindh Agriculture University (SAU), Tando Jam — BS in Software Engineering</span>
+        <span class="item-date">2022 – Expected July 2027</span>
       </div>
-      <div class="edu-degree">Score: <span class="edu-score">94.18%</span></div>
+      <p><strong>CGPA: 3.00 / 4.0</strong> (3.65 GPA in advanced third-year engineering coursework: Formal Methods, Software Architecture, Information Security, AI &amp; ML, Database Systems, Operating Systems, Computer Networks).</p>
+    </div>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Higher Secondary School Certificate (HSC-II Pre-Medical) — BISE Mirpurkhas</span>
+        <span class="item-date">2023 (Improved)</span>
+      </div>
+      <p><strong>94.18% (1,036 / 1,100 · Grade A-1)</strong> — Physics 193/200, Chemistry 193/200, Biology 194/200.</p>
     </div>
   </div>
 
-  <!-- CERTIFICATIONS -->
+  <!-- RESEARCH & PUBLICATIONS -->
   <div class="section">
-    <div class="section-title">Certifications &amp; Achievements</div>
-    <ul class="certs-list">
-      <li><strong>Alkhidmat Foundation Pakistan</strong> &mdash; Internship Achievement Award &amp; Completion Letter (Ref: AKFP/VM/2883) <em>(2026)</em> <a href="assets/Alkhidmat_Internship_Completion_Letter.pdf">[Verify PDF]</a> <a href="https://freeimage.host/i/nniprf1">[Award]</a></li>
-      <li><strong>Google</strong> &mdash; Google Agile Essentials Specialization <em>(Coursera, 2026)</em> <a href="https://coursera.org/share/9033557cbead26c661c1e8bff045b7ce">[Verify]</a></li>
-      <li><strong>Pakistan Hindu Council</strong> &mdash; Certificate of Internship in Data, Operations &amp; AI <em>(2026)</em> <a href="https://freeimage.host/i/CBVPY8l">[Verify]</a></li>
-      <li><strong>IBM</strong> &mdash; Introduction to Software Engineering Professional Certificate <em>(Coursera, 2025)</em> <a href="https://coursera.org/verify/E42GWWF22X5S">[Verify]</a></li>
-      <li><strong>DeepLearning.AI</strong> &mdash; AI For Everyone, taught by Andrew Ng <em>(Coursera, 2025)</em> <a href="https://www.coursera.org/account/accomplishments/verify/BTJWB77W6W2Q">[Verify]</a></li>
-      <li><strong>World Bank Group</strong> &mdash; Sustainable MSME Finance <em>(2025)</em></li>
-      <li><strong>Digital Skills Pakistan</strong> &mdash; Kamyaab Freelancer Program (KFP) <em>(2025)</em></li>
-      <li><strong>Great Future Pakistan</strong> &mdash; 🏆 <strong>National Talent Award</strong>, Great Future Talent Olympiad Batch VI <em>(December 2025)</em></li>
-      <li><strong>SAU Tando Jam STEP</strong> &mdash; Certificate of Achievement, Web Development Training Program <em>(2024)</em></li>
+    <div class="section-title">Research Preprints, Technical Reports &amp; Public Writing</div>
+    <ul>
+      <li><strong>Resilient Edge-Computing Architectures for Precision Agritech Under Extreme Arid Conditions: The Thar Desert Telemetry Blueprint</strong> — Sole Author, CERN Zenodo Technical Report (Nov 2026) | <a href="https://doi.org/10.5281/zenodo.23970079" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23970079</a>. Documents Agri-IDAS achieving 99.4% packet integrity over 12-hour blackouts and 38.6% irrigation water savings at 48°C.</li>
+      <li><strong>Benchmarking Intent Classification in Extremely Low-Resource Indo-Aryan Dialects: An Empirical Study on Dhatki Agricultural Telemetry</strong> — Sole Author, CERN Zenodo Preprint (Nov 2026) | <a href="https://doi.org/10.5281/zenodo.23958454" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23958454</a> | Dataset: <a href="https://huggingface.co/datasets/lokeshsonara/dhatki-agri-intents" target="_blank" rel="noopener noreferrer">Hugging Face</a>. Benchmarks deterministic lexical routing (0.0034 ms parse) vs. custom vernacular BPE + INT8 DistilBERT (89.4% Micro-F1 at 14.2 ms edge CPU latency).</li>
+      <li><strong>The Broken Ladder: Generative AI, Digital Feudalism, and the Structural Collapse of Entry-Level Tech Employment for Global South Graduates</strong> — Sole Author, CERN Zenodo Whitepaper (Nov 2026) | <a href="https://doi.org/10.5281/zenodo.23959079" target="_blank" rel="noopener noreferrer">v1 DOI: 10.5281/zenodo.23959079</a> (Concept DOI: 10.5281/zenodo.23959078, indexed in the open-research tracker AI Fault Line).</li>
+      <li><strong>Do States Eat Their Own? Predatory Debt, Digital Blackmail &amp; Thar's Suicide Crisis</strong> — Shewa Ram Suthar (SPO Sindh) &amp; Lokesh Kumar, CERN Zenodo Policy Brief (Nov 2026) | <a href="https://doi.org/10.5281/zenodo.23955391" target="_blank" rel="noopener noreferrer">DOI: 10.5281/zenodo.23955391</a>. Static APK forensics &amp; FIA/SECP socio-legal intervention framework.</li>
+      <li><strong>Agri-Logistics IDAS Joint Research Preprint (SAU &amp; MUET)</strong> — with Prof. Dr. Bhawani Shankar Chowdhry (Sitara-e-Imtiaz, MUET) &amp; SPO Pakistan (Oct 2026). Rectified 17.07% OSRM routing error (t=4.892, p=0.0017), 747.92 ms voice turnaround (&lt;1.0 s ISO 26262), backed by an EPICS in IEEE $9,175 grant dossier.</li>
+      <li><strong>National Press Op-Ed:</strong> "Why Fuel Cuts Rarely Reach the Kitchen Table", <em>Minute Mirror</em> (Dec 2, 2026) — <a href="https://minutemirror.com.pk/why-fuel-cuts-rarely-reach-the-kitchen-table-668344/" target="_blank" rel="noopener noreferrer">minutemirror.com.pk</a>.</li>
+    </ul>
+  </div>
+
+  <!-- FLAGSHIP ENGINEERING SYSTEMS -->
+  <div class="section">
+    <div class="section-title">Flagship Deployed Systems (5 Production &amp; Research Builds)</div>
+    <div class="item">
+      <div class="item-title">1. Agri-IDAS: Offline-First Arid Edge Telemetry &amp; Irrigation Platform <a href="https://agri-idas.tech/" target="_blank" rel="noopener noreferrer">agri-idas.tech ↗</a></div>
+      <p>ESP32-S3/STM32 sensor nodes, 868 MHz LoRa (5.2 km LOS), solar MPPT harvesting, SQLite ring-buffer gateways, GPRS fallback, and InfluxDB HUD delivering 99.4% telemetry integrity and 38.6% water savings under 48°C Thar desert conditions.</p>
+    </div>
+    <div class="item">
+      <div class="item-title">2. Dhatki-Agri-Intents: Low-Resource Vernacular NLP Pipeline &amp; Open Corpus <a href="https://huggingface.co/datasets/lokeshsonara/dhatki-agri-intents" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a></div>
+      <p>First 1,000-utterance MIT-licensed Dhatki/Sindhi agricultural intent dataset (Parquet) paired with dual-path edge inference: 0.0034 ms deterministic lexical baseline router and 14.2 ms INT8 DistilBERT neural classifier (89.4% Micro-F1).</p>
+    </div>
+    <div class="item">
+      <div class="item-title">3. Cyber-Extortion Defense: Predatory Loan APK Forensics &amp; Policy Platform <a href="https://doi.org/10.5281/zenodo.23955391" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+      <p>Static Android APK permission auditing (READ_CONTACTS, SMS/gallery exfiltration, C2 telemetry) mapped to FIA cybercrime takedown workflows and SPO Sindh grassroots protection protocols.</p>
+    </div>
+    <div class="item">
+      <div class="item-title">4. S-Jeewlani Jewellers: Live Bullion E-Commerce Web &amp; Google Play Store App <a href="https://sjeewlanijewellers.com/" target="_blank" rel="noopener noreferrer">sjeewlanijewellers.com ↗</a></div>
+      <p>Production commercial platform built with Next.js 15, React, and Android (published on Google Play Store), featuring automated Sindh Sarafa live gold rate synchronization, 24K/22K pricing algorithms, and WhatsApp alerts.</p>
+    </div>
+    <div class="item">
+      <div class="item-title">5. NexusOmni: AI Legal Contract Clause &amp; Liability Risk Engine <a href="https://nexus-omni-tdue.vercel.app/" target="_blank" rel="noopener noreferrer">Live App ↗</a></div>
+      <p>NLP clause extraction engine scoring 0–100 liability exposure across NDAs, indemnity, IP assignment, and termination clauses with actionable redline guidance.</p>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Work Experience (3 Internships Completed)</div>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Alkhidmat Foundation Pakistan — Summer Intern, Volunteer Management Dept.</span>
+        <span class="item-date">Jun 30 – Aug 30, 2026 · Ref: AKFP/VM/2883</span>
+      </div>
+      <ul>
+        <li>Coordinated volunteer mobilization, community outreach registration workflows, and operational field reporting across regional welfare programs; conferred the <strong>Achievement Award</strong> and formal Completion Letter.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Pakistan Hindu Council — Data, Operations &amp; AI Intern</span>
+        <span class="item-date">Mar 26 – May 7, 2026 · Hybrid</span>
+      </div>
+      <ul>
+        <li>Automated decentralized Python/Pandas data pipelines with privacy anonymization schemas and prototyped NLP/RAG internal knowledge retrieval tools to reduce reporting latency across regional hubs.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-header">
+        <span class="item-title">Interns Pakistan — Web Development Intern</span>
+        <span class="item-date">Dec 2024 – Jan 2025 · Remote</span>
+      </div>
+      <ul>
+        <li>Delivered responsive sprint-based front-end interfaces under strict functional criteria; Founder Shahzaib Khan noted performance exceeded expectations (Certificate ID: IPB5078277).</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- TECHNICAL COMPETENCIES -->
+  <div class="section">
+    <div class="section-title">Core Engineering Domains (WEF 2027 Aligned)</div>
+    <table class="skills-table">
+      <tr>
+        <td>AI, NLP &amp; Agentic Systems</td>
+        <td>Python, Hugging Face Datasets, Custom BPE Tokenization, INT8 Edge Quantization, DistilBERT/IndicBERT, RAG Pipelines, Gemini API, Pandas, NumPy</td>
+      </tr>
+      <tr>
+        <td>Cybersecurity &amp; Privacy</td>
+        <td>Android APK Static Permission Forensics, Privacy-Preserving Data Anonymization, Threat Modeling, Google Cybersecurity Foundations, SOC Telemetry</td>
+      </tr>
+      <tr>
+        <td>Edge IoT &amp; Geospatial</td>
+        <td>ESP32-S3 / STM32, Sub-GHz LoRa (868 MHz), Solar MPPT, SQLite Ring-Buffers, OSRM Graph Routing, NetworkX, Folium / Leaflet GIS, InfluxDB</td>
+      </tr>
+      <tr>
+        <td>Full-Stack &amp; Cloud</td>
+        <td>Next.js 15, React, TypeScript / JavaScript ES6+, SQL, Android (Google Play Store SDLC), Vercel, Docker, Git/GitHub, CI/CD, Technical Leadership</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- VERIFIED CREDENTIALS -->
+  <div class="section">
+    <div class="section-title">Selected Verified Credentials &amp; Honors (16 Total)</div>
+    <ul>
+      <li><strong>IEEE Student Member (#99402233)</strong> &amp; <strong>IEEE Computer Society Member (2026)</strong>; IEEE Karachi Section SAC Talk Series (Aug 2026).</li>
+      <li><strong>LUMSx &amp; PepsiCo (Roshan Kal Academy):</strong> Business Communication &amp; AI for Professionals (Oct 2026) · <strong>Google:</strong> Foundations of Cybersecurity (ID: 3NZWPQQJBMQ5) &amp; Agile Essentials (2026).</li>
+      <li><strong>IBM:</strong> Software Engineering · <strong>DeepLearning.AI:</strong> AI For Everyone · <strong>University of Michigan:</strong> Python · <strong>World Bank Group:</strong> Sustainable MSME Finance · <strong>Nestlé:</strong> NESTGEN 2026 (16-Module Suite) · <strong>National Talent Award</strong> (2025) &amp; <strong>Alkhidmat Achievement Award</strong> (2026).</li>
     </ul>
   </div>
 
 </div>
 
-<!-- Print Button (hidden on print) -->
-<div style="position:fixed;bottom:2rem;right:2rem;display:flex;gap:0.75rem;z-index:99" class="no-print">
-  <button onclick="window.print()"
-    style="background:#2563EB;color:#fff;border:none;padding:0.75rem 1.5rem;border-radius:8px;font-size:0.9rem;font-weight:700;cursor:pointer;box-shadow:0 4px 16px rgba(37,99,235,0.35)">
-    🖨️ Save as PDF
-  </button>
+<div class="toolbar no-print">
+  <a href="assets/Lokesh_Kumar_Resume.pdf?v=2027_v1" download>⬇ Download Official PDF</a>
+  <button onclick="window.print()">🖨️ Print Page</button>
+  <a href="index.html" class="secondary">← Back to Portfolio</a>
 </div>
-
-<style>
-  @media print { .no-print { display: none !important; } }
-</style>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fa9c6ce4a987430f84fca1fecac7699c"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
