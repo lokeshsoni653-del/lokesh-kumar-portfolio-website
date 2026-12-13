@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap">
   <title>Flagship Systems &amp; Engineering Prototypes — Lokesh Kumar</title>
   <meta content="Lokesh Kumar's 5 Flagship Research &amp; Production Systems (Agri-IDAS Edge IoT, Dhatki Low-Resource NLP, Cyber-Extortion APK Forensics, S-Jeewlani Jewellers, NexusOmni) plus 5 Independent Technical Simulations." name="description"/>
-  <link href="style.css?v=2026_v25" rel="stylesheet"/>
+  <link href="style.css?v=2026_v26" rel="stylesheet"/>
   <style>
     .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.5rem; }
     .project-card {
@@ -475,11 +475,15 @@
       </div>
 
     </div>
+  </div>
+</section>
 
-    <!-- ==============================================
-         TIER 2: INDEPENDENT CONCEPT PROTOTYPES & SIMULATIONS
-         ============================================== -->
-    <div class="tier-section-header reveal" style="margin-top: 2rem; margin-bottom: 1.5rem;">
+<!-- ==============================================
+     TIER 2: INDEPENDENT CONCEPT PROTOTYPES & SIMULATIONS
+     ============================================== -->
+<section class="section" id="simulations" style="scroll-margin-top: 84px; padding-top: 2.5rem;">
+  <div class="container">
+    <div class="tier-section-header reveal" style="margin-bottom: 1.5rem;">
       <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem; flex-wrap:wrap;">
         <span class="tier-badge tier-badge--tier2">Tier 2 · Independent Prototypes</span>
         <span style="font-size:0.82rem; color:var(--clr-muted); font-weight:600;">Self-Initiated Engineering Simulations (5 Selected)</span>
@@ -494,7 +498,7 @@
 
     <div class="projects-grid" style="margin-bottom: 3.5rem;">
 
-      <!-- SIM 1: Telenor Sentinel Cyber SOC -->
+      <!-- SIM 1: Sentinel Cyber SOC -->
       <div class="project-card reveal">
         <div class="project-card__header" style="background: rgba(239, 68, 68, 0.05);">
           <div class="project-card__emoji">🛡️</div>
@@ -522,7 +526,7 @@
         </div>
       </div>
 
-      <!-- SIM 2: NTDC Transmission SCADA -->
+      <!-- SIM 2: Power Grid SCADA -->
       <div class="project-card reveal">
         <div class="project-card__header" style="background: rgba(245, 158, 11, 0.06);">
           <div class="project-card__emoji">⚡</div>
@@ -579,13 +583,13 @@
         </div>
       </div>
 
-      <!-- SIM 4: PSO FuelWatch -->
+      <!-- SIM 4: FuelWatch -->
       <div class="project-card reveal">
         <div class="project-card__header" style="background: rgba(245, 158, 11, 0.06);">
           <div class="project-card__emoji">⛽</div>
           <div class="project-card__meta">
             <span class="status-badge prototype">Independent Logistics Simulation</span>
-            <h3 class="project-card__title" style="margin-top: 0.3rem;">PSO FuelWatch: Downstream Fuel Logistics &amp; Depot Simulator</h3>
+            <h3 class="project-card__title" style="margin-top: 0.3rem;">FuelWatch: Downstream Fuel Logistics &amp; Depot Simulator</h3>
             <div class="project-card__company">Concept Prototype • Strategic Days-of-Cover &amp; Tanker Dispatch Modeling</div>
           </div>
         </div>
@@ -608,7 +612,7 @@
         </div>
       </div>
 
-      <!-- SIM 5: MCB SmartBank 360 -->
+      <!-- SIM 5: SmartBank 360 -->
       <div class="project-card reveal">
         <div class="project-card__header" style="background: rgba(14, 165, 233, 0.06);">
           <div class="project-card__emoji">🏦</div>
@@ -687,8 +691,12 @@
   window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>20));
   document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobile-menu').classList.toggle('open'));
 
-  const observer=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');observer.unobserve(x.target)}}),{threshold:0.05});
-  document.querySelectorAll('.reveal').forEach(r=>observer.observe(r));
+  const reveals=document.querySelectorAll('.reveal');
+  const observer=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');observer.unobserve(x.target)}}),{threshold:0.01,rootMargin:'80px 0px'});
+  reveals.forEach(r=>observer.observe(r));
+  function revealVisibleNow(){reveals.forEach(r=>{if(r.getBoundingClientRect().top<window.innerHeight+120)r.classList.add('visible');});}
+  window.addEventListener('DOMContentLoaded',revealVisibleNow);
+  window.addEventListener('hashchange',()=>setTimeout(revealVisibleNow,50));
 </script>
 
 <button class="back-top" id="back-top" aria-label="Back to top">↑</button>
@@ -799,7 +807,7 @@
     </div>
   </div>
 </div>
-<script src="lk-chatbot.js?v=2026_v3"></script>
+<script src="lk-chatbot.js?v=2026_v4"></script>
 <!-- ════════════ END LK CHATBOT WIDGET ════════════ -->
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fa9c6ce4a987430f84fca1fecac7699c"}'></script><!-- End Cloudflare Web Analytics -->

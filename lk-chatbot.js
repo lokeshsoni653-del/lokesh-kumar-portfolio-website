@@ -1,4 +1,4 @@
-/* Lokesh Kumar Portfolio — Unified AI Chatbot Engine (v2026_v3) */
+/* Lokesh Kumar Portfolio — Unified AI Chatbot Engine (v2026_v4) */
 (function() {
   var CHAT_API_URL = 'https://lokesh-portfolio-bot.vercel.app/api/chat';
   var GREETING = "Hi! I'm Lokesh's AI assistant. Ask me about his 5 Flagship Engineering Systems, 4 CERN Zenodo DOIs, Hugging Face Dhatki NLP corpus, 5 independent concept simulations, Minute Mirror op-ed, or 16 verified credentials! 🚀";
@@ -101,14 +101,14 @@
       return "Among Lokesh's 5 real Tier-1 Flagship Systems are S-Jeewlani Jewellers (sjeewlanijewellers.com + Android app on Google Play Store — a Next.js 15/React commercial bullion platform with automated Sindh Sarafa live gold rate sync, transparent pricing calculator, and WhatsApp alerts) and NexusOmni (nexus-omni-tdue.vercel.app — an AI legal contract clause extraction & 0-100 liability risk scoring engine).";
     }
 
-    // 8. Independent Concept Prototypes & Simulations (Tier 2)
-    if (hasAny(query, ['simulation', 'prototype', 'telenor', 'sentinel', 'soc', 'ntdc', 'scada', 'pso', 'fuelwatch', 'mcb', 'smartbank'])) {
-      return "Alongside his 5 real Flagship Systems, Lokesh showcases 5 clearly labeled self-initiated Independent Concept Prototypes & Simulations (NOT official corporate client work): (1) Telenor Sentinel Cyber SOC (telecom SIEM & threat triage), (2) NTDC Transmission SCADA (grid telemetry & load dispatch), (3) Agri-Logistics IDAS Cloud (OSRM true-road routing & spoilage modeling), (4) PSO FuelWatch (fuel depot telemetry HUD), and (5) MCB SmartBank 360 (core banking liquidity & AML velocity simulation). See lokeshkumar.me/projects.html#simulations.";
+    // 8. General Projects / Flagship Systems (checked before simulation-only branch so "flagship systems and simulations?" returns full 2-tier answer)
+    if (hasAny(query, ['flagship', 'project', 'built', 'portfolio', 'catalog', 'tier'])) {
+      return "Lokesh organizes his engineering portfolio into 2 verified tiers: Tier 1 — 5 Real Flagship Production & Research Systems (Agri-IDAS Edge Telemetry, Dhatki-Agri-Intents NLP Corpus & Pipeline, Cyber-Extortion Defense APK Forensics, S-Jeewlani Jewellers Web + Google Play Store Android App, and NexusOmni AI Legal Risk Engine); and Tier 2 — 5 self-initiated Independent Concept Prototypes & Simulations (Sentinel Cyber SOC, Power Grid SCADA, Agri-Logistics IDAS Cloud, FuelWatch, and SmartBank 360 — NOT official corporate client work). Explore both tiers at lokeshkumar.me/projects.html (or lokeshkumar.me/projects.html#simulations).";
     }
 
-    // 9. General Projects / Flagship Systems
-    if (hasAny(query, ['project', 'flagship', 'system', 'built', 'portfolio', 'catalog', 'tier'])) {
-      return "Lokesh organizes his engineering portfolio cleanly into 2 verified tiers: Tier 1 — 5 Real Flagship Production & Research Systems (Agri-IDAS Edge Telemetry, Dhatki-Agri-Intents NLP Corpus & Pipeline, Cyber-Extortion Defense APK Forensics, S-Jeewlani Jewellers Web + Google Play Store Android App, and NexusOmni AI Legal Risk Engine); and Tier 2 — 5 self-initiated Independent Concept Prototypes & Simulations (Sentinel Cyber SOC, NTDC Transmission SCADA, Agri-Logistics IDAS Cloud, PSO FuelWatch, and MCB SmartBank 360), plus open-source auxiliary code on GitHub. Visit lokeshkumar.me/projects.html!";
+    // 9. Specific Independent Concept Prototypes & Simulations (Tier 2)
+    if (hasAny(query, ['simulation', 'prototype', 'sentinel', 'soc', 'scada', 'power grid', 'fuelwatch', 'smartbank'])) {
+      return "Alongside his 5 real Flagship Systems, Lokesh showcases 5 clearly labeled self-initiated Independent Concept Prototypes & Simulations (NOT official corporate client work): (1) Sentinel Cyber SOC (telecom security operations & RBAC/ISO 27001 simulation), (2) Power Grid SCADA (transmission load dispatch & 50 Hz frequency balancing simulation), (3) Agri-Logistics IDAS Cloud (NetworkX/Folium multi-stop agricultural routing prototype), (4) FuelWatch (downstream fuel logistics & depot inventory HUD simulation), and (5) SmartBank 360 (branch liquidity & rule-based AML velocity monitoring simulation). See lokeshkumar.me/projects.html#simulations.";
     }
 
     // 10. Work Experience & Internships

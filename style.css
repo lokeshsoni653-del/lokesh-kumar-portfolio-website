@@ -674,7 +674,7 @@ html { scroll-behavior: smooth; }
    ══════════════════════════════════════════════════ */
 
 /* ── Toggle Button ── */
-.lk-chat { position: fixed; bottom: 2rem; left: 1.5rem; z-index: 999999; font-family: var(--ff-sans, system-ui, sans-serif); }
+.lk-chat { position: fixed; bottom: 1.5rem; right: 1.5rem; left: auto; z-index: 999999; font-family: var(--ff-sans, system-ui, sans-serif); }
 
 .lk-chat__toggle {
   display: flex; align-items: center; gap: 0.5rem;
@@ -695,7 +695,7 @@ html { scroll-behavior: smooth; }
 
 /* ── Chat Panel ── */
 .lk-chat__panel {
-  position: absolute; bottom: calc(100% + 0.75rem); left: 0;
+  position: absolute; bottom: calc(100% + 0.75rem); right: 0; left: auto;
   width: 360px; max-height: 520px;
   background: var(--clr-bg); border: 1px solid var(--clr-border);
   border-radius: 1.25rem; box-shadow: 0 20px 60px rgba(0,0,0,0.18);
@@ -828,7 +828,8 @@ html { scroll-behavior: smooth; }
 @media(max-width: 600px) {
   .lk-chat {
     bottom: 1rem !important;
-    left: 1rem !important;
+    right: 1rem !important;
+    left: auto !important;
     z-index: 999999 !important;
   }
   .lk-chat__toggle {

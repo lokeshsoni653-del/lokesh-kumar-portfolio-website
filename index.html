@@ -18,7 +18,7 @@
   <meta property="og:image" content="https://lokeshkumar.me/avatar-v5.png">
 <meta property="og:url" content="https://lokeshkumar.me/"/>
   <meta property="og:type" content="website"/>
-  <link rel="stylesheet" href="style.css?v=2026_v25"/>
+  <link rel="stylesheet" href="style.css?v=2026_v26"/>
   <style>
     /* ——— Hero ——— */
     .hero {
@@ -1528,12 +1528,17 @@
     mobileMenu.classList.toggle('open');
   });
 
-  // Reveal on scroll
+  // Reveal on scroll (with immediate visibility for in-viewport & hash-target elements)
   const reveals = document.querySelectorAll('.reveal');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-  }, { threshold: 0.12 });
+  }, { threshold: 0.01, rootMargin: '80px 0px' });
   reveals.forEach(r => observer.observe(r));
+  function revealVisibleNow() {
+    reveals.forEach(r => { if (r.getBoundingClientRect().top < window.innerHeight + 120) r.classList.add('visible'); });
+  }
+  window.addEventListener('DOMContentLoaded', revealVisibleNow);
+  window.addEventListener('hashchange', () => setTimeout(revealVisibleNow, 50));
 </script>
 
 <script>
@@ -1541,7 +1546,7 @@
 (function() {
   var roles = [
     'Software Engineer & Data Systems Architect',
-    'Python Web Application Developer',
+    'Cybersecurity & Applied AI Researcher',
     'AI & NLP Applications Builder',
     'Supply Chain Data Engineer'
   ];
@@ -1724,7 +1729,7 @@ document.querySelectorAll('.featured__cards .feat-card').forEach(function(card, 
 
   </div>
 </div>
-<script src="lk-chatbot.js?v=2026_v3"></script>
+<script src="lk-chatbot.js?v=2026_v4"></script>
 <!-- ════════════ END LK CHATBOT WIDGET ════════════ -->
 
 
